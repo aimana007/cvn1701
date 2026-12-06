@@ -50,7 +50,7 @@
         a { color: var(--accent); }
         h1, h2, h3 { font-family: Poppins, system-ui, sans-serif; font-weight: 500; line-height: 1.2; margin: 0; }
         .frame { background: var(--bg); box-shadow: 2px 5px 30px rgba(0,0,0,.3); overflow: hidden; }
-        .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+        .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 
         .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 0; }
         .top a { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); text-decoration: none; font-size: 15px; }
@@ -61,7 +61,7 @@
 
         /* Intro: copy on the left, painted hull number on the right */
         .intro { display: grid; gap: 32px; align-items: center; padding: 40px 0 8px; }
-        @media (min-width: 800px) { .intro { grid-template-columns: 1fr 300px; } }
+        @media (min-width: 800px) { .intro { grid-template-columns: 1fr 340px; } }
         h1 { font-size: clamp(38px, 7vw, 58px); color: #fff; margin: 8px 0 10px; }
         .ask { color: var(--accent); font-family: Poppins, sans-serif; font-weight: 500; font-size: clamp(18px, 2.8vw, 22px); line-height: 1.35; margin: 0 0 14px; }
         .lede { margin: 0 0 24px; color: var(--muted); }
@@ -69,7 +69,7 @@
         .hull { border: 1px solid var(--line); border-radius: 20px; background: var(--panel); padding: 28px 20px; text-align: center; }
         .hull .was { font-family: Poppins, sans-serif; color: var(--muted); font-size: 22px; text-decoration: line-through; text-decoration-color: rgba(157,171,196,.6); }
         .hull .arrow { color: var(--muted); font-size: 22px; line-height: 1; margin: 6px 0; }
-        .hull .num { font-family: Poppins, sans-serif; font-weight: 600; color: #fff; font-size: clamp(44px, 9vw, 58px); line-height: 1; white-space: nowrap; text-shadow: 0 0 28px rgba(242,178,51,.35); }
+        .hull .num { font-family: Poppins, sans-serif; font-weight: 600; color: #fff; font-size: clamp(40px, 9vw, 56px); line-height: 1; white-space: nowrap; text-shadow: 0 0 28px rgba(242,178,51,.35); }
         .hull .cls { display: block; margin-top: 10px; color: var(--accent-2); letter-spacing: .3em; font-size: 14px; font-weight: 600; }
 
         .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
@@ -78,7 +78,7 @@
 
         section { padding: 56px 0 0; }
         h2 { font-size: clamp(24px, 4vw, 32px); margin: 6px 0 18px; }
-        section > p { color: var(--muted); max-width: 760px; }
+        section > p { color: var(--muted); max-width: 860px; }
         section > p strong { color: var(--text); font-weight: 600; }
 
         .wins { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 8px 0 20px; }
@@ -188,7 +188,7 @@
             <h2>Why CVN-1701?</h2>
             <p>Hull designations are administrative classifications, and the Navy has broken the sequence on purpose before:</p>
             <div class="wins">
-                <div class="win"><strong>SSN-21</strong><span>Submarine hull numbers had reached 773. The Navy jumped back to 21 for a boat designed for the 21st century, then resumed at 774.</span><em>USS Seawolf</em></div>
+                <div class="win"><strong>SSN-21</strong><span>The submarine sequence runs through SSN-773 and picks up again at SSN-774. In between, the Navy numbered the Seawolf class 21, 22 and 23.</span><em>USS Seawolf</em></div>
                 <div class="win"><strong>DDG-1000</strong><span>Destroyers were numbered in the low 100s. The Navy jumped to 1000 to mark a new generation.</span><em>USS Zumwalt</em></div>
                 <div class="win"><strong>OV-101</strong><span>Fans wrote in, and the first shuttle orbiter became Enterprise instead of Constitution.</span><em>NASA, 1976</em></div>
             </div>
