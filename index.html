@@ -102,6 +102,22 @@
         .hull .num { font-family: Poppins, sans-serif; font-weight: 600; color: #fff; font-size: clamp(40px, 9vw, 56px); line-height: 1; white-space: nowrap; text-shadow: 0 0 28px rgba(242,178,51,.35); }
         .hull .cls { display: block; margin-top: 10px; color: var(--accent-2); letter-spacing: .3em; font-size: 14px; font-weight: 600; }
 
+        /* Hero: the intro sits over a photo of the lead ship of the class */
+        .hero { position: relative; padding-bottom: 64px; background:
+            linear-gradient(180deg, rgba(8,18,38,.45) 0%, rgba(8,18,38,0) 20%, rgba(8,18,38,0) 66%, var(--bg) 100%),
+            linear-gradient(90deg, rgba(8,18,38,.9) 0%, rgba(8,18,38,.74) 34%, rgba(8,18,38,.22) 64%, rgba(8,18,38,0) 100%),
+            url(/images/hero-grf.webp) center 14% / cover no-repeat var(--bg); }
+        .hero .intro { padding: 96px 0 8px; min-height: 600px; }
+        .hero .lede, .hero .hashline { color: #c5d0e4; }
+        .hero .hull, .hero .facts li { background: rgba(8,18,38,.62); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+        .hero .credit { position: absolute; right: 16px; bottom: 12px; margin: 0; font-size: 12px; color: rgba(233,237,245,.62); }
+        @media (max-width: 799px) {
+            .hero { padding-bottom: 48px; background:
+                linear-gradient(180deg, rgba(8,18,38,.8) 0%, rgba(8,18,38,.88) 60%, var(--bg) 100%),
+                url(/images/hero-grf.webp) 58% top / cover no-repeat var(--bg); }
+            .hero .intro { padding-top: 40px; min-height: 0; }
+        }
+
         .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
         .facts li { border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; font-size: 14px; background: var(--panel); }
         .facts li b { color: var(--accent-2); font-weight: 600; }
@@ -165,6 +181,7 @@
 </head>
 <body>
 <div class="frame">
+    <div class="hero">
     <div class="wrap">
         <nav class="top">
             <a href="/"><img src="/assets/img/favicons/apple-touch-icon.png" alt="" width="36" height="36">Number Her 1701</a>
@@ -196,6 +213,10 @@
             <li><b>Built at:</b> Newport News Shipbuilding</li>
             <li><b>Delivery:</b> March 2031</li>
         </ul>
+    </div>
+        <p class="credit">USS Gerald R. Ford (CVN-78), lead ship of the class. U.S. Navy photo.</p>
+    </div>
+    <div class="wrap">
 
         <section>
             <p class="eyebrow">The idea</p>
