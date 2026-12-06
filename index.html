@@ -12,16 +12,16 @@
     <meta property="og:url" content="https://cvn1701.com/">
     <meta property="og:title" content="Number Her 1701">
     <meta property="og:description" content="The Navy is building its next USS Enterprise. One request: designate her CVN-1701. Sign the petition and write the Navy.">
-    <meta property="og:image" content="https://cvn1701.com/images/og-1701.jpg?v=4">
+    <meta property="og:image" content="https://cvn1701.com/images/og-1701.jpg?v=5">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="An aircraft carrier marked CVN-1701 at sea, with the sailing ship, an earlier carrier, the starship and the space shuttle Enterprise in the clouds above. Text: Number her 1701.">
-    <meta name="twitter:image" content="https://cvn1701.com/images/og-1701.jpg?v=4">
+    <meta name="twitter:image" content="https://cvn1701.com/images/og-1701.jpg?v=5">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="/assets/img/favicons/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="/assets/img/favicons/apple-touch-icon.png">
-    <meta name="theme-color" content="#0b0d0b">
+    <meta name="theme-color" content="#081226">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,18 +29,19 @@
 
     <style>
         :root {
-            --bg: #0b0d0b;
-            --panel: rgba(18, 22, 18, 0.82);
-            --text: #e8ece8;
-            --muted: #9aa59a;
-            --accent: #a6f21c;
-            --line: rgba(166, 242, 28, 0.25);
+            --bg: #081226;
+            --panel: rgba(16, 30, 58, 0.82);
+            --text: #e9edf5;
+            --muted: #9dabc4;
+            --accent: #f2b233;
+            --accent-2: #7fb8e6;
+            --line: rgba(127, 184, 230, 0.28);
         }
         * { box-sizing: border-box; }
         body {
             margin: 0;
             padding: clamp(10px, 3vw, 30px);
-            background: #404040;
+            background: #030812;
             color: var(--text);
             font: 17px/1.65 "Open Sans", system-ui, sans-serif;
             -webkit-font-smoothing: antialiased;
@@ -56,7 +57,7 @@
         .top a:hover { color: var(--accent); }
         .top img { width: 36px; height: 36px; }
 
-        .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .12em; font-size: 14px; font-weight: 600; margin: 0; }
+        .eyebrow { color: var(--accent-2); text-transform: uppercase; letter-spacing: .12em; font-size: 14px; font-weight: 600; margin: 0; }
 
         /* Intro: copy on the left, painted hull number on the right */
         .intro { display: grid; gap: 32px; align-items: center; padding: 40px 0 8px; }
@@ -66,14 +67,14 @@
         .lede { margin: 0 0 24px; color: var(--muted); }
 
         .hull { border: 1px solid var(--line); border-radius: 20px; background: var(--panel); padding: 28px 20px; text-align: center; }
-        .hull .was { font-family: Poppins, sans-serif; color: var(--muted); font-size: 22px; text-decoration: line-through; text-decoration-color: rgba(154,165,154,.6); }
+        .hull .was { font-family: Poppins, sans-serif; color: var(--muted); font-size: 22px; text-decoration: line-through; text-decoration-color: rgba(157,171,196,.6); }
         .hull .arrow { color: var(--muted); font-size: 22px; line-height: 1; margin: 6px 0; }
-        .hull .num { font-family: Poppins, sans-serif; font-weight: 600; color: #fff; font-size: clamp(44px, 9vw, 58px); line-height: 1; white-space: nowrap; text-shadow: 0 0 28px rgba(166,242,28,.35); }
-        .hull .cls { display: block; margin-top: 10px; color: var(--accent); letter-spacing: .3em; font-size: 14px; font-weight: 600; }
+        .hull .num { font-family: Poppins, sans-serif; font-weight: 600; color: #fff; font-size: clamp(44px, 9vw, 58px); line-height: 1; white-space: nowrap; text-shadow: 0 0 28px rgba(242,178,51,.35); }
+        .hull .cls { display: block; margin-top: 10px; color: var(--accent-2); letter-spacing: .3em; font-size: 14px; font-weight: 600; }
 
         .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
         .facts li { border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; font-size: 14px; background: var(--panel); }
-        .facts li b { color: var(--accent); font-weight: 600; }
+        .facts li b { color: var(--accent-2); font-weight: 600; }
 
         section { padding: 56px 0 0; }
         h2 { font-size: clamp(24px, 4vw, 32px); margin: 6px 0 18px; }
@@ -98,10 +99,10 @@
         .btns { display: flex; flex-wrap: wrap; gap: 12px; }
         .btns.center { justify-content: center; }
         .btn { display: inline-block; padding: 12px 26px; border-radius: 999px; font: 500 16px/1.4 Poppins, sans-serif; text-decoration: none; border: 2px solid var(--accent); background: transparent; cursor: pointer; transition: background .2s, color .2s; }
-        .btn-solid { background: var(--accent); color: #0b0d0b; }
+        .btn-solid { background: var(--accent); color: #081226; }
         .btn-solid:hover { background: transparent; color: var(--accent); }
         .btn-ghost { color: var(--accent); }
-        .btn-ghost:hover { background: var(--accent); color: #0b0d0b; }
+        .btn-ghost:hover { background: var(--accent); color: #081226; }
         .btn-sm { padding: 7px 18px; font-size: 14px; }
 
         /* Letters */
@@ -111,7 +112,7 @@
         details.letter summary::before { content: '+'; display: inline-block; width: 1.2em; color: var(--accent); }
         details.letter[open] summary::before { content: '\2212'; }
         details.letter summary small { display: block; padding-left: 1.2em; color: var(--muted); font-family: "Open Sans", sans-serif; font-weight: 400; font-size: 14px; }
-        .paper { margin: 14px 0 12px; padding: 22px 24px; border-radius: 10px; background: #f3f5ef; color: #1b1f1b; font-size: 15px; line-height: 1.6; max-height: 420px; overflow: auto; }
+        .paper { margin: 14px 0 12px; padding: 22px 24px; border-radius: 10px; background: #f2f4f8; color: #141b2b; font-size: 15px; line-height: 1.6; max-height: 420px; overflow: auto; }
         .paper p { margin: 0 0 12px; color: inherit; }
         .paper p:last-child { margin-bottom: 0; }
         .letter-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 8px; }
@@ -293,7 +294,7 @@
         </div>
     </div>
     <footer>
-        <small>&copy; 2026 Number Her 1701, by <a href="https://aimana.org/">Aiman Al-Khazaali</a> &middot; <a href="/press/">Press kit</a> &middot; An independent public campaign, not affiliated with the U.S. Navy, the Department of Defense or Paramount.</small>
+        <small>&copy; 2026 Number Her 1701, by <a href="https://aimana.org/">AimanA</a> &middot; <a href="/press/">Press kit</a> &middot; An independent public campaign, not affiliated with the U.S. Navy, the Department of Defense or Paramount.</small>
     </footer>
 </div>
 <script>
