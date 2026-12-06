@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Number Her 1701 | Designate the future USS Enterprise as CVN-1701</title>
+    <meta name="description" content="The Navy is building its next USS Enterprise. We're asking it to designate her CVN-1701. Sign the petition, write the Navy, and call your representatives.">
+    <link rel="canonical" href="https://cvn1701.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Number Her 1701">
+    <meta property="og:url" content="https://cvn1701.com/">
+    <meta property="og:title" content="Number Her 1701">
+    <meta property="og:description" content="The Navy is building its next USS Enterprise. One request: designate her CVN-1701. Sign the petition and write the Navy.">
+    <meta property="og:image" content="https://cvn1701.com/images/og-1701.jpg?v=4">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="An aircraft carrier marked CVN-1701 at sea, with the sailing ship, an earlier carrier, the starship and the space shuttle Enterprise in the clouds above. Text: Number her 1701.">
+    <meta name="twitter:image" content="https://cvn1701.com/images/og-1701.jpg?v=4">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/assets/img/favicons/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="/assets/img/favicons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0b0d0b">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0b0d0b;
+            --panel: rgba(18, 22, 18, 0.82);
+            --text: #e8ece8;
+            --muted: #9aa59a;
+            --accent: #a6f21c;
+            --line: rgba(166, 242, 28, 0.25);
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: clamp(10px, 3vw, 30px);
+            background: #404040;
+            color: var(--text);
+            font: 17px/1.65 "Open Sans", system-ui, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        a { color: var(--accent); }
+        h1, h2, h3 { font-family: Poppins, system-ui, sans-serif; font-weight: 500; line-height: 1.2; margin: 0; }
+        .frame { background: var(--bg); box-shadow: 2px 5px 30px rgba(0,0,0,.3); overflow: hidden; }
+        .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+        .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 0; }
+        .top a { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); text-decoration: none; font-size: 15px; }
+        .top a:hover { color: var(--accent); }
+        .top img { width: 36px; height: 36px; }
+
+        .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .12em; font-size: 14px; font-weight: 600; margin: 0; }
+
+        /* Intro: copy on the left, painted hull number on the right */
+        .intro { display: grid; gap: 32px; align-items: center; padding: 40px 0 8px; }
+        @media (min-width: 800px) { .intro { grid-template-columns: 1fr 300px; } }
+        h1 { font-size: clamp(38px, 7vw, 58px); color: #fff; margin: 8px 0 10px; }
+        .ask { color: var(--accent); font-family: Poppins, sans-serif; font-weight: 500; font-size: clamp(18px, 2.8vw, 22px); line-height: 1.35; margin: 0 0 14px; }
+        .lede { margin: 0 0 24px; color: var(--muted); }
+
+        .hull { border: 1px solid var(--line); border-radius: 20px; background: var(--panel); padding: 28px 20px; text-align: center; }
+        .hull .was { font-family: Poppins, sans-serif; color: var(--muted); font-size: 22px; text-decoration: line-through; text-decoration-color: rgba(154,165,154,.6); }
+        .hull .arrow { color: var(--muted); font-size: 22px; line-height: 1; margin: 6px 0; }
+        .hull .num { font-family: Poppins, sans-serif; font-weight: 600; color: #fff; font-size: clamp(44px, 9vw, 58px); line-height: 1; white-space: nowrap; text-shadow: 0 0 28px rgba(166,242,28,.35); }
+        .hull .cls { display: block; margin-top: 10px; color: var(--accent); letter-spacing: .3em; font-size: 14px; font-weight: 600; }
+
+        .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
+        .facts li { border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; font-size: 14px; background: var(--panel); }
+        .facts li b { color: var(--accent); font-weight: 600; }
+
+        section { padding: 56px 0 0; }
+        h2 { font-size: clamp(24px, 4vw, 32px); margin: 6px 0 18px; }
+        section > p { color: var(--muted); max-width: 760px; }
+        section > p strong { color: var(--text); font-weight: 600; }
+
+        .wins { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 8px 0 20px; }
+        .win { border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: var(--panel); }
+        .win strong { display: block; font-family: Poppins, sans-serif; font-weight: 500; font-size: clamp(28px, 5vw, 36px); line-height: 1.1; color: var(--accent); }
+        .win span { display: block; margin-top: 8px; font-size: 16px; line-height: 1.45; }
+        .win em { display: block; margin-top: 8px; color: var(--muted); font-style: normal; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+
+        /* The four actions */
+        .steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 20px; counter-reset: step; }
+        .steps > li { counter-increment: step; position: relative; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 24px 24px 24px 76px; }
+        .steps > li::before { content: counter(step); position: absolute; left: 22px; top: 22px; width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); font-family: Poppins, sans-serif; font-weight: 500; display: grid; place-items: center; }
+        .steps h3 { font-size: 20px; margin: 6px 0 6px; }
+        .steps p { margin: 0 0 16px; color: var(--muted); }
+        .steps p:last-child { margin-bottom: 0; }
+        @media (max-width: 599px) { .steps > li { padding: 70px 20px 22px; } .steps > li::before { left: 20px; top: 18px; } }
+
+        .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+        .btns.center { justify-content: center; }
+        .btn { display: inline-block; padding: 12px 26px; border-radius: 999px; font: 500 16px/1.4 Poppins, sans-serif; text-decoration: none; border: 2px solid var(--accent); background: transparent; cursor: pointer; transition: background .2s, color .2s; }
+        .btn-solid { background: var(--accent); color: #0b0d0b; }
+        .btn-solid:hover { background: transparent; color: var(--accent); }
+        .btn-ghost { color: var(--accent); }
+        .btn-ghost:hover { background: var(--accent); color: #0b0d0b; }
+        .btn-sm { padding: 7px 18px; font-size: 14px; }
+
+        /* Letters */
+        details.letter { border-top: 1px solid var(--line); margin-top: 16px; }
+        details.letter summary { cursor: pointer; padding: 14px 0 4px; font-family: Poppins, sans-serif; font-weight: 500; color: var(--text); list-style: none; }
+        details.letter summary::-webkit-details-marker { display: none; }
+        details.letter summary::before { content: '+'; display: inline-block; width: 1.2em; color: var(--accent); }
+        details.letter[open] summary::before { content: '\2212'; }
+        details.letter summary small { display: block; padding-left: 1.2em; color: var(--muted); font-family: "Open Sans", sans-serif; font-weight: 400; font-size: 14px; }
+        .paper { margin: 14px 0 12px; padding: 22px 24px; border-radius: 10px; background: #f3f5ef; color: #1b1f1b; font-size: 15px; line-height: 1.6; max-height: 420px; overflow: auto; }
+        .paper p { margin: 0 0 12px; color: inherit; }
+        .paper p:last-child { margin-bottom: 0; }
+        .letter-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 8px; }
+        .letter-tools span { color: var(--muted); font-size: 14px; }
+        .note { font-size: 14px; color: var(--muted); }
+
+        .tag { font-family: Poppins, sans-serif; font-weight: 500; color: var(--accent); white-space: nowrap; }
+        .hashline { margin: 20px 0 0; color: var(--muted); font-size: 15px; }
+
+        .cta { margin: 56px 0 0; padding: 36px clamp(20px, 4vw, 40px); border: 1px solid var(--line); border-radius: 20px; background: var(--panel); text-align: center; }
+        .cta h2 { margin-top: 0; }
+        .cta p { color: var(--muted); max-width: 600px; margin: 0 auto 24px; }
+        .closer { margin: 64px 0 0; text-align: center; }
+        .closer p { color: var(--muted); margin: 0 0 6px; font-size: clamp(18px, 2.6vw, 22px); }
+        .closer h2 { font-size: clamp(34px, 6vw, 52px); color: #fff; margin: 10px 0 26px; }
+
+        footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 36px 16px; text-align: center; }
+        footer small { color: var(--muted); }
+    </style>
+</head>
+<body>
+<div class="frame">
+    <div class="wrap">
+        <nav class="top">
+            <a href="/">Number Her 1701</a>
+            <a href="https://ink.aimana.org/p/number-her-1701">Read the full case &rarr;</a>
+        </nav>
+
+        <header class="intro">
+            <div>
+                <p class="eyebrow">America's 250th &middot; Star Trek's 60th &middot; The fan-named shuttle's 50th</p>
+                <h1>Number her 1701</h1>
+                <p class="ask">The United States Navy is building its next USS Enterprise. We're asking the Navy to give her a number worthy of her name.</p>
+                <p class="lede">One request: designate the future USS Enterprise (CVN-80) as <strong>CVN-1701</strong>.</p>
+                <div class="btns">
+                    <a class="btn btn-solid" href="https://c.org/jFnwhzSBPQ">Sign the petition</a>
+                    <a class="btn btn-ghost" href="https://ink.aimana.org/p/number-her-1701">Read the original article</a>
+                </div>
+                <p class="hashline">Tag your posts <span class="tag">#CVN1701</span> on Instagram, X, Threads, Bluesky, TikTok, Facebook and LinkedIn. That's how we find each other, and how the Navy sees how many of us there are.</p>
+            </div>
+            <div class="hull" aria-label="Hull number CVN-80 becomes CVN-1701">
+                <div class="was" aria-hidden="true">CVN-80</div>
+                <div class="arrow" aria-hidden="true">&darr;</div>
+                <div class="num" aria-hidden="true">CVN-1701</div>
+                <span class="cls" aria-hidden="true">USS ENTERPRISE</span>
+            </div>
+        </header>
+
+        <ul class="facts">
+            <li><b>Ship:</b> third Gerald R. Ford-class carrier</li>
+            <li><b>Built at:</b> Newport News Shipbuilding</li>
+            <li><b>Delivery:</b> March 2031</li>
+        </ul>
+
+        <section>
+            <p class="eyebrow">The idea</p>
+            <h2>There is only one Enterprise</h2>
+            <p>Well, historically, there have been several. Nine American warships have carried the name, and one fictional starship made it famous across the world.</p>
+            <p>The next USS Enterprise is being built at Newport News Shipbuilding. She is the third Gerald R. Ford-class aircraft carrier, and her current designation is CVN-80. <strong>We believe she should be CVN-1701.</strong></p>
+            <p>That number is instantly recognizable to generations of Star Trek fans. But its connection to the Navy runs deeper than a television series. Gene Roddenberry named his starship after real American Navy vessels, particularly the legendary USS Enterprise (CV-6).</p>
+            <p>The Navy inspired Star Trek. Star Trek helped inspire the naming of NASA's first space shuttle orbiter. Now we have an opportunity to close the loop.</p>
+        </section>
+
+        <section>
+            <p class="eyebrow">Precedent</p>
+            <h2>We have done this before</h2>
+            <p>In 1976, Star Trek fans organized a letter-writing campaign asking NASA to name its first space shuttle orbiter Enterprise. President Gerald Ford approved the name, and on September 17, 1976, the shuttle Enterprise was unveiled.</p>
+            <p><strong>No internet. No social media. Just people who believed a name mattered.</strong> Fifty years later, we can make the same kind of request.</p>
+        </section>
+
+        <section>
+            <p class="eyebrow">Why it can work</p>
+            <h2>Why CVN-1701?</h2>
+            <p>Hull designations are administrative classifications, and the Navy has broken the sequence on purpose before:</p>
+            <div class="wins">
+                <div class="win"><strong>SSN-21</strong><span>Attack submarines were numbered in the 700s. The Navy jumped back to 21 for a submarine built for the 21st century.</span><em>USS Seawolf</em></div>
+                <div class="win"><strong>DDG-1000</strong><span>Destroyers were numbered in the low 100s. The Navy jumped to 1000 to mark a new generation.</span><em>USS Zumwalt</em></div>
+                <div class="win"><strong>OV-101</strong><span>Fans wrote in, and the first shuttle orbiter became Enterprise instead of Constitution.</span><em>NASA, 1976</em></div>
+            </div>
+            <p>We recognize that CVN-80 is already well into construction and that changing its designation would require administrative coordination. But she is not expected to be delivered until March 2031. <strong>There is time to consider it.</strong></p>
+            <p>And if changing CVN-80 is impractical, we ask that the first carrier of the next class be considered for the designation CVN-1701.</p>
+        </section>
+
+        <section id="act">
+            <p class="eyebrow">Take action</p>
+            <h2>Make your voice heard</h2>
+            <p>There are four ways to help.</p>
+            <ol class="steps">
+                <li>
+                    <h3>Sign the petition</h3>
+                    <p>Numbers are the argument. In 1976, organizers won by showing how big the fan community was.</p>
+                    <div class="btns"><a class="btn btn-solid" href="https://c.org/jFnwhzSBPQ">Sign on Change.org</a></div>
+                </li>
+                <li>
+                    <h3>Write to the Navy</h3>
+                    <p>The Secretary of the Navy names ships and has the final say. Navy Regulations make the Chief of Naval Operations responsible for classifying them. So we're writing to both: ask the Secretary to approve the proposal, and the CNO to review the hull classification and designation.</p>
+                    <p>Copy a letter, add your name and city, print it and mail it. Keep it respectful; it's going to people who serve.</p>
+
+                    <details class="letter">
+                        <summary>Letter to the Secretary of the Navy<small>The Honorable Hung Cao, Acting Secretary of the Navy</small></summary>
+                        <div class="paper" id="letter-secnav">
+                            <p>The Honorable Hung Cao<br>Acting Secretary of the Navy<br>Office of the Secretary of the Navy<br>1000 Navy Pentagon, Room 4D652<br>Washington, DC 20350</p>
+                            <p><b>Subject: Request to designate the future USS Enterprise (CVN-80) as CVN-1701</b></p>
+                            <p>Dear Secretary Cao,</p>
+                            <p>I am writing to respectfully request that the Department of the Navy consider designating the future USS Enterprise, currently designated CVN-80, as CVN-1701.</p>
+                            <p>This request recognizes an extraordinary connection between American naval history and one of the most enduring works of American popular culture.</p>
+                            <p>The name Enterprise has been carried by generations of American warships, most notably USS Enterprise (CV-6), whose service during World War II established an extraordinary legacy of courage and endurance. That legacy inspired Gene Roddenberry when he named the starship Enterprise in Star Trek.</p>
+                            <p>In 1976, Star Trek fans successfully petitioned President Gerald Ford and NASA to name the first space shuttle orbiter Enterprise. Their efforts demonstrated that public enthusiasm for American history, exploration, and innovation could meaningfully influence a federal naming decision.</p>
+                            <p>As we celebrate America's 250th anniversary, Star Trek's 60th anniversary, and the 50th anniversary of the shuttle Enterprise's unveiling, I believe there is an opportunity to recognize that shared heritage once again.</p>
+                            <p>I respectfully request that you direct the appropriate Navy offices to evaluate designating CVN-80 as CVN-1701, in coordination with the Chief of Naval Operations regarding the associated hull classification and designation.</p>
+                            <p>I recognize that the ship is already under construction and that changing an existing designation would require administrative coordination. However, with delivery currently scheduled for March 2031, there remains an opportunity to consider the request.</p>
+                            <p>If changing CVN-80's designation is determined to be impractical, I ask that the Navy consider CVN-1701 for the first aircraft carrier of the next class.</p>
+                            <p>This is not a request to diminish the Navy's traditions. It is a request to celebrate them, and to recognize the remarkable connection between the real Enterprise and the fictional ship that carried her name to generations around the world.</p>
+                            <p>The Navy gave Star Trek its Enterprise. I hope the Department will consider returning that favor.</p>
+                            <p>Respectfully,</p>
+                            <p>[Your Name]<br>[City, State]<br>[Optional email address]</p>
+                        </div>
+                        <div class="letter-tools">
+                            <button class="btn btn-ghost btn-sm" type="button" data-copy="letter-secnav">Copy letter</button>
+                            <span>Mail to the address at the top of the letter.</span>
+                        </div>
+                    </details>
+
+                    <details class="letter">
+                        <summary>Letter to the Chief of Naval Operations<small>Admiral Daryl Caudle, Chief of Naval Operations</small></summary>
+                        <div class="paper" id="letter-cno">
+                            <p>Admiral Daryl Caudle<br>Chief of Naval Operations<br>Office of the Chief of Naval Operations<br>2000 Navy Pentagon<br>Washington, DC 20350-2000</p>
+                            <p><b>Subject: Request for review of proposed CVN-1701 hull designation for USS Enterprise</b></p>
+                            <p>Dear Admiral Caudle,</p>
+                            <p>I am writing to request your consideration of a public proposal to designate the future USS Enterprise, currently designated CVN-80, as CVN-1701.</p>
+                            <p>The proposal recognizes the historical connection between the United States Navy and the Star Trek franchise, whose fictional starship Enterprise was named in honor of real American naval vessels, particularly USS Enterprise (CV-6).</p>
+                            <p>In 1976, public advocacy by Star Trek fans helped persuade President Gerald Ford and NASA to name the first space shuttle orbiter Enterprise. That decision became an enduring example of the connection between American technological achievement, naval heritage, and popular culture.</p>
+                            <p>Fifty years later, as the Navy builds another Enterprise, there is an opportunity to recognize that legacy.</p>
+                            <p>I understand that the Secretary of the Navy holds authority for approving ship names, while Navy Regulations Article 0406 assigns the Chief of Naval Operations responsibility for ship classification for administrative purposes.</p>
+                            <p>Accordingly, I respectfully ask that your office review the feasibility of designating the future Enterprise as CVN-1701 and coordinate with the Secretary of the Navy and the appropriate Navy organizations regarding the necessary classification and administrative actions.</p>
+                            <p>The proposal acknowledges that CVN-80 is already under construction and that a change would require coordination across the Navy's records, systems, and acquisition documentation.</p>
+                            <p>If the proposed change is impractical for CVN-80, I ask that the Navy consider the designation for the first aircraft carrier of the next class.</p>
+                            <p>This is a respectful request to recognize an extraordinary piece of American naval heritage and the cultural legacy that grew from it.</p>
+                            <p>Thank you for your consideration and for your service.</p>
+                            <p>Respectfully,</p>
+                            <p>[Your Name]<br>[City, State]<br>[Optional email address]</p>
+                        </div>
+                        <div class="letter-tools">
+                            <button class="btn btn-ghost btn-sm" type="button" data-copy="letter-cno">Copy letter</button>
+                            <span>Mail to the address at the top of the letter.</span>
+                        </div>
+                    </details>
+                    <p class="note" style="margin-top:14px">Mail to the Pentagon is security-screened, so it can take a few weeks to arrive. That's normal.</p>
+                </li>
+                <li>
+                    <h3>Contact your representatives</h3>
+                    <p>Ask your U.S. representative and senators to support the request. Members of the House and Senate Armed Services Committees matter most: Congress can direct this in the annual defense authorization bill if the Navy won't act on its own.</p>
+                    <div class="btns">
+                        <a class="btn btn-ghost" href="https://www.house.gov/representatives/find-your-representative">Find your representative</a>
+                        <a class="btn btn-ghost" href="https://www.senate.gov/senators/senators-contact.htm">Find your senators</a>
+                    </div>
+                </li>
+                <li>
+                    <h3>Spread the word</h3>
+                    <p>Share this campaign with Star Trek fans, veterans, naval historians, and anyone who believes that some names deserve to live forever. Tag it <span class="tag">#CVN1701</span>. In 1976 they counted the letters. This time they'll count the posts.</p>
+                    <div class="btns"><button class="btn btn-ghost" type="button" id="share">Share this page</button></div>
+                </li>
+            </ol>
+        </section>
+
+        <div class="cta">
+            <p class="eyebrow">A special request to the Enterprise family</p>
+            <h2>Tell us your Enterprise story</h2>
+            <p>If you served aboard CVN-65, or a family member served aboard CV-6 or any other American ship named Enterprise, we'd particularly like to hear from you. Your stories are part of this ship's legacy.</p>
+            <div class="btns center">
+                <a class="btn btn-solid" href="mailto:stories@cvn1701.com?subject=My%20Enterprise%20story">Share your Enterprise story</a>
+            </div>
+        </div>
+
+        <div class="closer">
+            <p>The Navy gave Star Trek its Enterprise.<br>Let's ask for the favor back.</p>
+            <h2>Number her 1701.</h2>
+            <div class="btns center"><a class="btn btn-solid" href="https://c.org/jFnwhzSBPQ">Sign the petition</a></div>
+        </div>
+    </div>
+    <footer>
+        <small>&copy; 2026 Number Her 1701, by <a href="https://aimana.org/">Aiman Al-Khazaali</a> &middot; <a href="/press/">Press kit</a> &middot; An independent public campaign, not affiliated with the U.S. Navy, the Department of Defense or Paramount.</small>
+    </footer>
+</div>
+<script>
+    (function () {
+        function flash(btn, text) {
+            var old = btn.textContent;
+            btn.textContent = text;
+            setTimeout(function () { btn.textContent = old; }, 2000);
+        }
+        document.querySelectorAll('[data-copy]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var el = document.getElementById(btn.getAttribute('data-copy'));
+                var text = Array.prototype.map.call(el.querySelectorAll('p'), function (p) { return p.innerText; }).join('\n\n');
+                navigator.clipboard.writeText(text).then(function () { flash(btn, 'Copied'); }, function () { flash(btn, 'Select and copy manually'); });
+            });
+        });
+        var share = document.getElementById('share');
+        share.addEventListener('click', function () {
+            var data = { title: 'Number Her 1701', text: 'The Navy is building its next USS Enterprise. Let\'s ask for CVN-1701. #CVN1701', url: 'https://cvn1701.com/' };
+            if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+            navigator.clipboard.writeText(data.text + ' ' + data.url).then(function () { flash(share, 'Link copied'); });
+        });
+    })();
+</script>
+</body>
+</html>

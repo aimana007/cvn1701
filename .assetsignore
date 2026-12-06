@@ -1,0 +1,6 @@
+# Repo/config files that must not be published as part of the site
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+drafts
