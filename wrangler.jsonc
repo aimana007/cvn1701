@@ -4,6 +4,8 @@
   "compatibility_date": "2026-11-01",
   // Static site: serve the repo root as assets, no Worker script.
   "assets": {
-    "directory": "."
+    "directory": ".",
+    // Unknown paths get 404.html with a real 404 status.
+    "not_found_handling": "404-page"
   }
 }
