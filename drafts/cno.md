@@ -25,6 +25,8 @@ The proposal acknowledges that CVN-80 is already under construction and that a c
 
 If the proposed change is impractical for CVN-80, I ask that the Navy consider the designation for the first aircraft carrier of the next class.
 
+I would also note the benefit to the Navy. A carrier designated CVN-1701 would be recognized on sight well beyond the fleet, and would give the Navy a lasting point of connection with the young Americans it hopes to recruit, for the fifty years she is built to serve.
+
 This is a respectful request to recognize an extraordinary piece of American naval heritage and the cultural legacy that grew from it.
 
 Thank you for your consideration and for your service.

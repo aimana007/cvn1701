@@ -26,6 +26,8 @@ I recognize that the ship is already under construction and that changing an exi
 
 If changing CVN-80's designation is determined to be impractical, I ask that the Navy consider CVN-1701 for the first aircraft carrier of the next class.
 
+The designation would also serve the Navy. A carrier numbered 1701 would be recognized on sight by Americans who have never followed the fleet, including the young people the Navy hopes to recruit. In 1977, NASA asked Nichelle Nichols of Star Trek to help recruit astronauts for the shuttle program, and the class selected the following year included Sally Ride and Guion Bluford. I believe the Navy has a similar opportunity.
+
 This is not a request to diminish the Navy's traditions. It is a request to celebrate them, and to recognize the remarkable connection between the real Enterprise and the fictional ship that carried her name to generations around the world.
 
 The Navy gave Star Trek its Enterprise. I hope the Department will consider returning that favor.
